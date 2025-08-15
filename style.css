@@ -1,0 +1,36 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    margin: 50px;
+}
+
+#exibicao-palavra{
+    font-size: 3em;
+    margin-bottom: 30px;
+}
+
+#letras-chutadas{
+    font-size: 2em;
+    color: red;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+#mensagem{
+    display: none;
+}
+
+#botao-reiniciar{
+    display: none;
+    margin: auto;
+    background-color: green;
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#botao-reiniciar:hover{
+    background-color: rgb(8, 51, 8);
+}
